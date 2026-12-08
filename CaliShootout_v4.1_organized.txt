@@ -287,7 +287,7 @@ mkFrame(titleBar, COL.HEADER, 0, 20, WIN_W, 8, 3)
 local titleLbl = mkLbl(titleBar, "@proffeseronyx  |  CRACKEDHAVEN  v4.1", 11, COL.TEXT, Enum.TextXAlignment.Left, 4)
 sized(titleLbl, 10, 0, WIN_W - 80, 28)
 
-local subLbl = mkLbl(titleBar, "discord.gg/NapnuAEv3n", 10, COL.SUBTEXT, Enum.TextXAlignment.Right, 4)
+local subLbl = mkLbl(titleBar, "discord.gg/FMnqRMgGpv", 10, COL.SUBTEXT, Enum.TextXAlignment.Right, 4)
 sized(subLbl, 0, 0, WIN_W - 80, 28)
 
 local closeBtn = mkBtn(titleBar, "×", 14, COL.HEADER, COL.SUBTEXT, 4)
