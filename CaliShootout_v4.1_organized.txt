@@ -1,8 +1,7 @@
 --[[============================================================================
     SCRIPT HAVEN  -  CALI SHOOTOUT HUB  v4.1
-    Original author : @kms.lua        Discord: discord.gg/NapnuAEv3n
+    Original author : @proffeseronyx        Discord: discord.gg/FMnqRMgGpv
     
-    Cracked by @professeronyx     Discord:https://discord.gg/FMnqRMgGpv
 
     ORGANIZED / ANNOTATED COPY
       - Game logic is unchanged.
@@ -285,7 +284,7 @@ stroke(winRoot, COL.BORDER)
 local titleBar = mkFrame(winRoot, COL.HEADER, 0, 0, WIN_W, 28, 2)
 mkFrame(titleBar, COL.HEADER, 0, 20, WIN_W, 8, 3)
 
-local titleLbl = mkLbl(titleBar, "@kms.lua  |  CRACKEDHAVEN  v4.1", 11, COL.TEXT, Enum.TextXAlignment.Left, 4)
+local titleLbl = mkLbl(titleBar, "@proffeseronyx  |  CRACKEDHAVEN  v4.1", 11, COL.TEXT, Enum.TextXAlignment.Left, 4)
 sized(titleLbl, 10, 0, WIN_W - 80, 28)
 
 local subLbl = mkLbl(titleBar, "discord.gg/NapnuAEv3n", 10, COL.SUBTEXT, Enum.TextXAlignment.Right, 4)
